@@ -58,7 +58,7 @@ nav a:hover {
   min-height: 500px;
   background:
     linear-gradient(rgba(30, 48, 35, .65), rgba(30, 48, 35, .65)),
-    url("../img/terraza-clementina.webp") center/cover;
+    url("terraza-clementina.webp") center/cover;
   color: white;
   display: flex;
   align-items: center;
